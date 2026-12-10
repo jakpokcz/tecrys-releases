@@ -4,6 +4,14 @@
 <title>Tecrys</title>
 <!-- items, newest first -->
 <item>
+<title>Tecrys 0.6.0 (build 37)</title>
+<pubDate>Thu, 10 Dec 2026 17:02:40 -0000</pubDate>
+<sparkle:version>37</sparkle:version>
+<sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+<description><![CDATA[<ul><li>Holes and sketches on faces made by Mirror now go into the body (such faces were read as facing inward, so a hole cut only 1 mm with a flat bottom).</li><li>The Hole dialog has Reverse direction, to flip a hole picked on such a face before this build.</li><li>A chamfer wider than a face beside its edge no longer fails: on straight edges between flat faces it is cut as a flat bevel through whatever it reaches (#48).</li><li>Linear and circular patterns take a line, circle or arc of a shown sketch as direction or axis (#31).</li><li>Sketching snaps to the middle of round body edges (#2).</li></ul>]]></description>
+<enclosure url="https://github.com/jakpokcz/tecrys-releases/releases/download/v0.6.0-37/Tecrys-0.6.0-37-windows-arm64.exe" sparkle:edSignature="4ViZexJ9ZmK3m1Z9wkRAlxHgUxh1Rrebn9btBQQJ85CsyvmcpZ1kkbLgREmy6loEw5X3BTDmk5Uu0iRViVXoDw==" length="37497345" type="application/octet-stream" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /SUPPRESSMSGBOXES /CLOSEAPPLICATIONS"/>
+</item>
+<item>
 <title>Tecrys 0.6.0 (build 36)</title>
 <pubDate>Thu, 10 Dec 2026 16:11:26 -0000</pubDate>
 <sparkle:version>36</sparkle:version>
