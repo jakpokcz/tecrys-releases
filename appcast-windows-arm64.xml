@@ -4,6 +4,14 @@
 <title>Tecrys</title>
 <!-- items, newest first -->
 <item>
+<title>Tecrys 0.6.0 (build 36)</title>
+<pubDate>Thu, 10 Dec 2026 16:11:26 -0000</pubDate>
+<sparkle:version>36</sparkle:version>
+<sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+<description><![CDATA[<ul><li>Plane, Axis and Point dialogs take the points, lines (also centrelines), circles and arcs of shown sketches as references; the result follows the sketch (#46).</li><li>In the Plane, Axis and Point dialogs, what a click would pick lights up under the pointer: sketch geometry, faces, edges, vertices and planes.</li><li>Holes can go on any face in the same plane as the first one, also faces not joined to it (#47).</li></ul>]]></description>
+<enclosure url="https://github.com/jakpokcz/tecrys-releases/releases/download/v0.6.0-36/Tecrys-0.6.0-36-windows-arm64.exe" sparkle:edSignature="NhTTd/7zOyRh+SP+viJNNpxa4qrXZscz0pW6kE/4pthTPwnleXM3e8ZTgf8TVTLNeuzndnduVd+AiVDjO8AUBg==" length="37490944" type="application/octet-stream" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /SUPPRESSMSGBOXES /CLOSEAPPLICATIONS"/>
+</item>
+<item>
 <title>Tecrys 0.6.0 (build 31)</title>
 <pubDate>Wed, 25 Nov 2026 06:55:18 -0000</pubDate>
 <sparkle:version>31</sparkle:version>
