@@ -4,6 +4,15 @@
 <title>Tecrys</title>
 <!-- items, newest first -->
 <item>
+<title>Tecrys 0.6.0 (build 38)</title>
+<pubDate>Thu, 10 Dec 2026 17:28:51 -0000</pubDate>
+<sparkle:version>38</sparkle:version>
+<sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>Faster parts: an edit rebuilds only from the feature changed, so changing a late feature, previews in feature dialogs and clicks in the pattern dialog no longer rebuild the whole part (on a 31-feature part: 0.45 s → 0.04 s after an edit, about 1 ms for a click).</li><li>Cuts and joins of bodies run on all processor cores.</li></ul>]]></description>
+<enclosure url="https://github.com/jakpokcz/tecrys-releases/releases/download/v0.6.0-38/Tecrys-0.6.0-38.dmg" sparkle:edSignature="50qXveyysZ1DDsKwMEMfA/c29ccvkQ5BJdsnhH1mz2ZAQkHL5Xdgtn049m+StfJ8coZW452juYgqnrqJ87yOAA==" length="39283753" type="application/octet-stream" sparkle:os="macos"/>
+</item>
+<item>
 <title>Tecrys 0.6.0 (build 37)</title>
 <pubDate>Thu, 10 Dec 2026 17:02:40 -0000</pubDate>
 <sparkle:version>37</sparkle:version>
